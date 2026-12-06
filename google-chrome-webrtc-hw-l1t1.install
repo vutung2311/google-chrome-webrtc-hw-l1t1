@@ -1,0 +1,13 @@
+post_install() {
+  echo "==> google-chrome-webrtc-hw-l1t1 installed."
+  echo "    1. Fully restart Google Chrome so WebRtcAV1HWEncode and external extension"
+  echo "       discovery take effect."
+  echo "    2. Accept the one-time 'Enable extension' prompt in each Chrome profile"
+  echo "       used for Meet/Discord (or enable under chrome://extensions)."
+  echo "    3. Verify GPU encode in chrome://webrtc-internals"
+  echo "       (encoderImplementation: VaapiVideoEncodeAccelerator)."
+}
+
+post_upgrade() {
+  post_install
+}
