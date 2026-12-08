@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "WebRTC Linux Hardware Encode (L1T1)",
-  "version": "1.0.0",
-  "description": "Forces single-layer L1T1 scalability on VP9/AV1 WebRTC streams so Linux Chrome uses VA-API GPU encoding on Meet and Discord.",
+  "version": "1.1.0",
+  "description": "Forces single-layer L1T1 scalability on VP9/AV1 WebRTC streams and releases dropped Discord DAVE VA-API bitstream buffers on Linux Chrome.",
   "content_scripts": [
     {
       "matches": [

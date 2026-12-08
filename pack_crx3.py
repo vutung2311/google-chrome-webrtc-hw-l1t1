@@ -128,6 +128,13 @@ def pack_crx3(src_dir: Path, out_dir: Path, key_path: Path, crx_install_path: st
     descriptor = {
         "external_crx": crx_install_path,
         "external_version": version,
+        "user_type": [
+            "unmanaged",
+            "managed",
+            "child",
+            "guest",
+            "managed_guest",
+        ],
     }
     (out_dir / f"{ext_id}.json").write_text(
         json.dumps(descriptor, indent=2) + "\n", encoding="utf-8"

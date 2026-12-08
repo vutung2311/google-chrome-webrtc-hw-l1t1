@@ -1,6 +1,9 @@
 # google-chrome-webrtc-hw-l1t1
 
-Arch Linux companion package for `google-chrome` that installs a signed local CRX3 external extension forcing single-layer `L1T1` scalability on `VP9`/`AV1` WebRTC streams for Google Meet and Discord, while preserving native GPU `H.264 L1T2`.
+Arch Linux companion package for `google-chrome` that installs a signed local CRX3 external extension unlocking Linux VA-API WebRTC GPU encoding on Google Meet and Discord:
+
+- Forces single-layer `L1T1` scalability on `VP9`/`AV1` WebRTC streams while preserving native GPU `H.264 L1T2`.
+- **v1.1.0:** Wraps Discord's DAVE E2EE `encryption-worker` (`RTCRtpScriptTransform`) so dropped outgoing `RTCEncodedVideoFrame`s immediately release their `VaapiVideoEncodeAccelerator` output bitstream buffers instead of stalling capture and encoding (`Error: 2011`).
 
 ## Why
 

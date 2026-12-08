@@ -1,7 +1,7 @@
 # Maintainer: Tung Vu
 
 pkgname=google-chrome-webrtc-hw-l1t1
-pkgver=1.0.0
+pkgver=1.1.0
 pkgrel=1
 pkgdesc="Chrome external extension unlocking Linux VA-API WebRTC GPU encoding (Meet & Discord)"
 arch=('any')
